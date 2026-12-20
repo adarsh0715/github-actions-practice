@@ -1,0 +1,18 @@
+name: auto Linter
+on: 
+  push:
+    paths: "*.py"
+
+jobs:
+  code:
+    runs-on: ubuntu-latest
+    #this steps will automatically clone code of current branch into runner
+    steps:
+      - name: checkout the code
+        uses: actions/checkout@v7
+      - name: install liner
+        run: pip install ruff
+        
+
+        
+  
