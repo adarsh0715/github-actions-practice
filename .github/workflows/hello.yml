@@ -1,0 +1,31 @@
+#workflow
+#should have name
+
+
+#jobs
+#should be inside workflow
+
+#steps
+#should be insde jobs
+#actions
+#should be inside setps
+
+
+
+name: Hello
+
+#on tells when workflow will run
+
+on:
+  workflow_dispatch: 
+#job tell what workflow should do there can be once or more than one jobs so we write jobs 
+#jobs is a object so it need indentaiton
+jobs:
+  say-hello: 
+    #created a ephermal container with ubuntu running
+    runs-on: ubuntu-latest
+    steps:
+      - name: say hello to all
+        run: echo "hello dosto"
+
+
