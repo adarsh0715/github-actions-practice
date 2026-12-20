@@ -1,0 +1,43 @@
+#goal : builder image for dev board and push to docker hub
+
+name: CI
+
+on: 
+  push:
+   branches: [master]
+
+jobs:
+  build-and-push:
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkout code
+        uses: actions/checkout@v7
+      - name: docker Setup[login]
+        uses: docker/login-action@v4
+        with:
+          username: ${{vars.DOCKERHUB_USERNAME }}
+          password: ${{secrets.DOCKERHUB_TOKEN }}
+        
+        
+
+
+
+   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
